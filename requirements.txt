@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+gradio
+torch
+transformers
+peft
+bitsandbytes
+datasets
+trl
